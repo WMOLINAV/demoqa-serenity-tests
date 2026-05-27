@@ -1,0 +1,53 @@
+# 🚀 DemoQA Serenity Screenplay Tests
+
+Proyecto de automatización para DemoQA usando Serenity BDD, Screenplay y Cucumber.
+
+---
+
+## 📌 Objetivo
+
+Automatizar la sección Text Box aplicando buenas prácticas de diseño, separación de responsabilidades y ejecución controlada.
+
+---
+
+## 🏗️ Estructura del proyecto
+
+- runners: ejecución
+- stepdefinitions: pasos Gherkin
+- tasks: acciones
+- questions: validaciones
+- ui: localizadores
+- features: escenarios
+
+---
+
+## ⚙️ Separación Screenplay
+
+- Task: acciones del usuario
+- Question: validaciones
+- UI: elementos (Targets)
+
+---
+
+## 🌿 Ramas
+
+- main: versión estable
+- feature/textbox-con-and: versión inicial con AND
+- feature/textbox-sin-and: versión refactorizada sin AND
+
+---
+
+## 🧠 Concepto clave
+
+La eliminación de AND mejora:
+
+- claridad
+- trazabilidad
+- reutilización
+
+---
+
+## ▶️ Ejecución
+
+### Ejecutar todo
+``

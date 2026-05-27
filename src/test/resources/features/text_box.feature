@@ -6,6 +6,7 @@ Feature: Pruebas de elementos Web - DemoQA
     Then el título de la sección "Text Box" debe estar visible
     And el formulario con los campos de texto debe ser visible en la pantalla
 
+
   Scenario: Validar que el botón Check Box del menú lateral es interactuable
     Given que el usuario se encuentra en la página de Elements de DemoQA
     When el menú lateral izquierdo esté completamente cargado

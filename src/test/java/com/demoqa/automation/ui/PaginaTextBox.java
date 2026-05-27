@@ -13,5 +13,6 @@ public class PaginaTextBox {
     public static final Target INPUT_CURRENT_ADDRESS = Target.the("campo Current Address").located(By.id("currentAddress"));
     public static final Target INPUT_PERMANENT_ADDRESS = Target.the("campo Permanent Address").located(By.id("permanentAddress"));
     public static final Target RESULTADO = Target.the("contenedor de resultados").located(By.id("output"));
+    public static final Target FORMULARIO = Target.the("formulario principal").located(By.id("userForm"));
 
 }

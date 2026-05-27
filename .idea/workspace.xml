@@ -4,7 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9d98667b-7194-4e19-9f96-775ffba28c69" name="Changes" comment="" />
+    <list default="true" id="9d98667b-7194-4e19-9f96-775ffba28c69" name="Changes" comment="feat: implementación inicial de escenarios Text Box con AND&#10;&#10;- escenarios de validación de formulario&#10;- implementación con Screenplay (Tasks y Questions)&#10;- validaciones de visibilidad e interacción&#10;``">
+      <change afterPath="$PROJECT_DIR$/README" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/demoqa/automation/questions/TextBoxPageVisibleV2Question.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/demoqa/automation/stepdefinitions/TextBoxV2Steps.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/features/text_box_Sin_And.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/demoqa/automation/questions/CheckBoxHabilitadoQuestion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/demoqa/automation/questions/CheckBoxHabilitadoQuestion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/demoqa/automation/runners/DemoQARunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/demoqa/automation/runners/DemoQARunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/demoqa/automation/stepdefinitions/TextBoxSteps.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/demoqa/automation/ui/PaginaTextBox.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/demoqa/automation/ui/PaginaTextBox.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/features/text_box.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/text_box.feature" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -18,6 +29,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
@@ -32,19 +48,23 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Cucumber Java.Feature: text_box.executor": "Run",
+    "Cucumber Java.Feature: text_box_Sin_And.executor": "Run",
+    "Cucumber Java.Scenario: Validar interacción con la opción Check Box del menú lateral.executor": "Run",
     "Cucumber Java.Scenario: Validar la aparición del contenedor de resultados tras hacer clic.executor": "Run",
     "Cucumber Java.Scenario: Validar que el botón Check Box del menú lateral es interactuable.executor": "Run",
     "Cucumber Java.Scenario: Verificar el estado del botón de Submit.executor": "Run",
     "Cucumber Java.Scenario: Verificar que el campo de Email está listo para interactuar.executor": "Run",
     "Cucumber Java.Scenario: Verificar que el formulario de Text Box es visible al cargar la página.executor": "Run",
+    "Cucumber Java.Scenario: Verificar visibilidad del formulario Text Box al cargar la página.executor": "Run",
     "JUnit.CucumberTestSuite.executor": "Run",
     "JUnit.DemoQARunner.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "feature/textbox-sin-and",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/home/wmolina/demoqa-serenity-tests",
@@ -59,14 +79,14 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Cucumber Java.Feature: text_box">
-    <configuration name="Feature: text_box" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="JUnit.DemoQARunner">
+    <configuration name="Feature: text_box_Sin_And" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
       <option name="CUCUMBER_CORE_VERSION" value="7" />
-      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/text_box.feature" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/text_box_Sin_And.feature" />
       <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
       <module name="demoqa-serenity-tests" />
       <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity" />
-      <option name="SUGGESTED_NAME" value="Feature: text_box" />
+      <option name="SUGGESTED_NAME" value="Feature: text_box_Sin_And" />
       <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
       <extension name="coverage">
         <pattern>
@@ -78,52 +98,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Scenario: Validar la aparición del contenedor de resultados tras hacer clic" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+    <configuration name="Scenario: Validar interacción con la opción Check Box del menú lateral" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
       <option name="CUCUMBER_CORE_VERSION" value="7" />
-      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/text_box.feature" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/text_box_Sin_And.feature" />
       <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
       <module name="demoqa-serenity-tests" />
-      <option name="NAME_FILTER" value="^Validar la aparición del contenedor de resultados tras hacer clic$" />
-      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Validar la aparición del contenedor de resultados tras hacer clic$&quot;" />
-      <option name="SUGGESTED_NAME" value="Scenario: Validar la aparición del contenedor de resultados tras hacer clic" />
-      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="io.cucumber.core.cli.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Scenario: Validar que el botón Check Box del menú lateral es interactuable" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
-      <option name="CUCUMBER_CORE_VERSION" value="7" />
-      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/text_box.feature" />
-      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
-      <module name="demoqa-serenity-tests" />
-      <option name="NAME_FILTER" value="^Validar que el botón Check Box del menú lateral es interactuable$" />
-      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Validar que el botón Check Box del menú lateral es interactuable$&quot;" />
-      <option name="SUGGESTED_NAME" value="Scenario: Validar que el botón Check Box del menú lateral es interactuable" />
-      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="io.cucumber.core.cli.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Scenario: Verificar el estado del botón de Submit" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
-      <option name="CUCUMBER_CORE_VERSION" value="7" />
-      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/text_box.feature" />
-      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
-      <module name="demoqa-serenity-tests" />
-      <option name="NAME_FILTER" value="^Verificar el estado del botón de Submit$" />
-      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Verificar el estado del botón de Submit$&quot;" />
-      <option name="SUGGESTED_NAME" value="Scenario: Verificar el estado del botón de Submit" />
+      <option name="NAME_FILTER" value="^Validar interacción con la opción Check Box del menú lateral$" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Validar interacción con la opción Check Box del menú lateral$&quot;" />
+      <option name="SUGGESTED_NAME" value="Scenario: Validar interacción con la opción Check Box del menú lateral" />
       <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
       <extension name="coverage">
         <pattern>
@@ -154,13 +136,47 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Scenario: Verificar visibilidad del formulario Text Box al cargar la página" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="7" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/text_box_Sin_And.feature" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+      <module name="demoqa-serenity-tests" />
+      <option name="NAME_FILTER" value="^Verificar visibilidad del formulario Text Box al cargar la página$" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Verificar visibilidad del formulario Text Box al cargar la página$&quot;" />
+      <option name="SUGGESTED_NAME" value="Scenario: Verificar visibilidad del formulario Text Box al cargar la página" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DemoQARunner" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="demoqa-serenity-tests" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.demoqa.automation.runners.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.demoqa.automation.runners" />
+      <option name="MAIN_CLASS_NAME" value="com.demoqa.automation.runners.DemoQARunner" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Cucumber Java.Feature: text_box" />
-        <item itemvalue="Cucumber Java.Scenario: Validar la aparición del contenedor de resultados tras hacer clic" />
-        <item itemvalue="Cucumber Java.Scenario: Verificar el estado del botón de Submit" />
+        <item itemvalue="JUnit.DemoQARunner" />
+        <item itemvalue="Cucumber Java.Feature: text_box_Sin_And" />
+        <item itemvalue="Cucumber Java.Scenario: Validar interacción con la opción Check Box del menú lateral" />
+        <item itemvalue="Cucumber Java.Scenario: Verificar visibilidad del formulario Text Box al cargar la página" />
         <item itemvalue="Cucumber Java.Scenario: Verificar que el campo de Email está listo para interactuar" />
-        <item itemvalue="Cucumber Java.Scenario: Validar que el botón Check Box del menú lateral es interactuable" />
       </list>
     </recent_temporary>
   </component>
@@ -190,12 +206,26 @@
       <workItem from="1779419918490" duration="13000" />
       <workItem from="1779420434333" duration="22000" />
       <workItem from="1779897221996" duration="270000" />
-      <workItem from="1779898439324" duration="500000" />
+      <workItem from="1779898439324" duration="21970000" />
     </task>
+    <task id="LOCAL-00001" summary="feat: implementación inicial de escenarios Text Box con AND&#10;&#10;- escenarios de validación de formulario&#10;- implementación con Screenplay (Tasks y Questions)&#10;- validaciones de visibilidad e interacción&#10;``">
+      <option name="closed" value="true" />
+      <created>1779899121240</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1779899121241</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: implementación inicial de escenarios Text Box con AND&#10;&#10;- escenarios de validación de formulario&#10;- implementación con Screenplay (Tasks y Questions)&#10;- validaciones de visibilidad e interacción" />
+    <MESSAGE value="feat: implementación inicial de escenarios Text Box con AND&#10;&#10;- escenarios de validación de formulario&#10;- implementación con Screenplay (Tasks y Questions)&#10;- validaciones de visibilidad e interacción&#10;``" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: implementación inicial de escenarios Text Box con AND&#10;&#10;- escenarios de validación de formulario&#10;- implementación con Screenplay (Tasks y Questions)&#10;- validaciones de visibilidad e interacción&#10;``" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
